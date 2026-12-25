@@ -1,3 +1,8 @@
+---
+layout: w-nav
+title: Navidrome
+---
+
 # Navidrome
 
 ## Tagging
@@ -14,7 +19,9 @@ I used to just use the Navidrome UI but I wanted backup offline cache downloadin
 
 ## Android Client
 
-My requirements:
+I chose Substreamer from amongst other options for reasons I forgot now. It works decently, but after Pysonic, I decided to go through the available clients again.
+
+My current requirements:
 
 * It actually connects to my server
     * I use a self-signed certificate. Adding a certificate to the Android Root Store is low-key useless; unless it's specified by the app, it doesn't use user-added certs.
@@ -29,25 +36,46 @@ My requirements:
     * I don't want to use data during everyday commute
 * Free
 
-(The '-' means I never got far enough to test)
+Legend:
 
-|  Client |  Free |  Connects |  Local |  Playlist View Add |  Filter Shared Playlists |  Offline |
+* **-:** I never got far enough to test if it had that feature or not
+* **PL:** Playlist
+
+|  Client |  Free |  Connects |  Local |  PL View Add |  Filter Shared PL |  Offline |
 |---|---|---|---|---|---|---|
-|  Substreamer |  ✅ |  ✅ |  ❌ |  ❌ |  ❌ |  ✅ |
-|  Symphonium |  ❌ |  - |  ✅ |  - |  - |  - |
-|  Jellybox |  ✅ |  ✅ |  ❌ |  ❌ |  ❌ |  ✅ |
+|  Substreamer [^1] |  ✅ |  ✅ |  ❌ |  ❌ |  ❌ |  ✅ |
+|  Nori |  ✅ |  ✅ |  ✅ |  ❌ |  ✅[^2] |  ✅ |
+|  CassetteCat |  ✅ |  ✅ |  ✅ |  ✅[^4] |  - |  ✅ |
+|  Yuzic |  ✅ |  ✅ |  ✅ |  ❌ |  ❌ |  ✅ |
+|  Navic |  ✅ |  ✅ |  ✅ |  ❌ |  ❌ |  ✅ |
+|  Wavio |  ✅ |  ✅ |  ✅ |  ❌ |  ❌ |  ✅ |
+|  Chora |  ✅ |  ✅ |  ✅ |  ❌ |  ❌ |  ✅ |
+|  Rufin |  ✅ |  ✅ |  ✅ |  ❌ |  ❌ |  ✅ |
+|  Muliber |  ✅ |  ✅ |  ✅ |  ❌ |  [^3] |  ✅ |
+|  Tempus |  ✅ |  ✅ |  ❌ |  ❌ |  ❌ |  ✅ |
+|  Naviamp |  ✅ |  ✅ |  ❌ |  ❌ |  ❌ |  ✅ |
+|  Jellybox[^5] |  ✅ |  ✅ |  ❌ |  ❌ |  ❌ |  ✅ |
+|  Vibrdrome  |  ✅ |  ❌[^6] |  ❌ |  ✅ |  ❌ |  ✅ |
 |  Subsonic Player |  ✅ |  ❌ |  - |  - |  - |  - |
 |  Resonus |  ✅ |  ❌ |  - |  - |  - |  - |
+|  Nocturne |  ✅ |  ❌ |  - |  - |  - |  - |
+|  Sylvakru |  ✅ |  ❌ |  ✅ |  - |  - |  - |
+|  Lucify |  - |  ❌ |  - |  - |  - |  - |
+|  MusicLab+ |  - |  ❌ |  - |  - |  - |  - |
 |  Solound |  ❌ |  ✅ |  ✅ |  - |  - |  - |
-|  Muliber |   |   |   |   |   |   |
-|  Naviamp |   |   |   |   |   |   |
-|  CassetteCat |   |   |   |   |   |   |
-|  Yuzic |   |   |   |   |   |   |
-|  Navic |   |   |   |   |   |   |
-|  MusicLab+ |   |   |   |   |   |   |
-|  Wavio |   |   |   |   |   |   |
+|  Symphonium |  ❌ |  - |  ✅ |  - |  - |  - |
 
+Also tested ink music, Resonance, Project Blue, and Firmium but I couldn't figure out how to use it (blank, couldn't connect, complicated etc.). Skipped a few because cost & doesn't play local files. A few clients had customisable themes (especially Catpuccin Mocha), which was nice, except for the fact they failed almost everything else.
+
+So, now debating between Nori & CassetteCat…
 
 ## Other
 
 Interested in Trackhop; haven't used it yet.
+
+[^1]: Can change playback speed, which was a feature I wanted before but probably wasn't the deciding factor for Substreamer… 
+[^2]: Well, it's not filtered out, it's just delineated, but that's better than the majority of client apps
+[^3]: You have to manually pick which playlists to sync; the picker doesn't distinguish between personal & shared playlists
+[^4]: Doesn't automatically sync playlists between server & app; have to import from m3u file
+[^5]: Can choose between Navidrome libraries; a few other clients can do that too
+[^6]: Doesn't work on Android app; works on web app
