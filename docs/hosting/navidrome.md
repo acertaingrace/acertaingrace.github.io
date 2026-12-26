@@ -69,9 +69,50 @@ Also tested ink music, Resonance, Project Blue, and Firmium but I couldn't figur
 
 So, now debating between Nori & CassetteCat…
 
+<table><thead>
+  <tr>
+    <th>CassetteCat</th>
+    <th>Nori</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <!--CassetteCat-->
+    <td>
+        <ul>
+            <li>Can add songs from playlist view</li>
+            <li>Have to import playlist manually; doesn't sync</li>
+            <li>Easy switch between seeing Navidrome and local files (or both)</li>
+            <li>Very granular customisation appearance-wise</li>
+            <li>Clean Up Library function to find duplicates</li>
+        </ul>
+    </td>
+    <!--Nori-->
+    <td>
+        <ul>
+            <li>Separates shared playlists from personal playlists</li>
+            <li>Integrates with Navidrome (listening data, playlist sync)</li>
+            <li>Can connect 2 users from Navidrome as separate profiles without logging out</li>
+            <li>Can choose between different Navidrome libraries</li>
+            <li>Really granular filters/views when browsing library</li>
+        </ul>
+    </td>
+  </tr>
+</tbody>
+</table>
+
+So basically, Nori just has better Navidrome integration while CassetteCat has better UI. Both doesn't do periodic backup of .m3u files nor automatic import of .m3u files (unlike Augustro). Was thinking to hack CassetteCat playlist syncing problems by periodically backing up Navidrome playlist to a shared folder.
+
 ## Other
 
-Interested in Trackhop; haven't used it yet.
+* I would like to use Trackhop to sync playlists; however requires Spotify premium (experimental currently doesn't work on Desktop/Docker)
+    * SyncDisBoi also has same problem
+* I use Augustro Music Player to play local files on my phone
+    * I want to replace with a client that can read both Navidrome & local but there are some unique features that I would miss
+        * Circular playback interface
+        * Periodic backup of playlists to .m3u files
+
+## Notes
 
 [^1]: Can change playback speed, which was a feature I wanted before but probably wasn't the deciding factor for Substreamer… 
 [^2]: Well, it's not filtered out, it's just delineated, but that's better than the majority of client apps
